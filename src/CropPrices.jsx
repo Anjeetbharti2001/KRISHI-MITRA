@@ -22,7 +22,7 @@ const availableCrops = [
     async function fetchPrices() {
       try {
         const response = await fetch(
-          'http://localhost:5000/mandi-prices'
+          'https://krishi-mitra-backend-qu51.onrender.com/mandi-prices'
         );
 
         if (!response.ok) {

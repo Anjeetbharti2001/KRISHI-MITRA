@@ -164,7 +164,7 @@ function AIChat() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/ask-ai',
+        'https://krishi-mitra-backend-qu51.onrender.com/ask-ai',
         {
           method: 'POST',
           headers: {
