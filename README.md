@@ -4,6 +4,10 @@
 
 Our goal is to make agricultural information more accessible to farmers.
 
+## 🌐 Live Demo
+
+**Try Krishi Mitra:** [Visit Live Website](https://krishi-mitra-c66c.vercel.app/)
+
 ## 🚀 Features
 
 - 🌦️ **Weather Information** – Check weather information using location search.
