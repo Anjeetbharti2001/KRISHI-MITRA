@@ -6,6 +6,14 @@ Our goal is to make agricultural information more accessible to farmers.
 
 ## 🌐 Live Demo
 
+## 📸 Project Screenshots
+
+### AI Farmer Assistant
+![AI Assistant](screenshots/ai-assistant.webp)
+
+### Live Odisha Mandi Prices
+![Mandi Prices](screenshots/mandi-prices.webp)
+
 **Try Krishi Mitra:** [Visit Live Website](https://krishi-mitra-c66c.vercel.app/)
 
 ## 🚀 Features
